@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>邱梓钿的个人主页</title>
+<meta name="description" content="邱梓钿，中山大学计算机学院硕士研究生，研究方向为三维内容生成。">
+<link rel="alternate" hreflang="en" href="../">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="page">
+
+<h1>邱梓钿的个人主页</h1>
+
+<div class="sign" role="img" aria-label="正在建设中"><p>UNDER CONSTRUCTION</p></div>
+
+<hr>
+
+<table class="box" role="presentation">
+<tr>
+<td class="portrait"><img src="../images/photo.jpg" width="140" height="196" alt="邱梓钿"></td>
+<td class="about">
+<p>我是<a href="https://www.sysu.edu.cn/">中山大学</a>计算机学院的硕士研究生，导师是<a href="https://isee-ai.cn/~wuancong">吴岸聪</a>副教授。本科毕业于中山大学智能工程学院智能科学与技术专业，导师是<a href="https://ise.sysu.edu.cn/teacher/JinZhi">金枝</a>教授。</p>
+<p>我的研究方向是三维内容生成，主要包括组合式三维场景生成和 CAD 生成，此前也做过双目图像超分辨率和视频压缩。目前在 <a href="https://www.meshy.ai/">Meshy</a> 实习，从事 CAD 生成研究。</p>
+<p>邮箱：<a href="mailto:qiuzd@mail2.sysu.edu.cn">qiuzd@mail2.sysu.edu.cn</a></p>
+<p>[ <a href="https://github.com/qiuzidian">GitHub</a> | <a href="../" lang="en" hreflang="en">English</a> ]</p>
+</td>
+</tr>
+</table>
+
+<hr>
+
+<h2>论文</h2>
+
+<!--
+  一篇论文一行，新的放上面；最新一篇在标题后加 <span class="new">NEW!</span>
+  images/名字.jpg 平时显示，images/名字-results.jpg 鼠标移上去显示（尺寸相同），images/full/ 下放点开看的原图。
+  图统一宽 300 px，高度按图片宽高比（2.0 到 2.3）算，和右边的文字差不多高；文字比图矮时铺满图的高度（.lines 的 min-height），图比文字矮时，白底的图框和图连成一片。
+-->
+
+<table class="box papers" role="presentation">
+<tr>
+<td class="fig"><a href="../images/full/x-3dcomposer-results.webp"><img src="../images/x-3dcomposer.jpg" width="300" height="140" alt="X-3DComposer framework"><img class="flip" src="../images/x-3dcomposer-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:140px">
+<div><a href="https://arxiv.org/abs/2611.32491"><b>X-3DComposer: Feed-Forward 3D Scene Composition with Any Assets from Any Views</b></a> <span class="new">NEW!</span></div>
+<div><b>Zidian&nbsp;Qiu</b>, Ancong&nbsp;Wu</div>
+<div><i>CVPR 2027</i>, under review &nbsp;[ <a href="https://arxiv.org/abs/2611.32491">arXiv</a> | <a href="https://github.com/qiuzidian/X-3DComposer">Code</a> ]</div>
+<div>Given scene images from any views and a 3D asset for each object, predicts the rotation, translation and scale of every object in a single forward pass, without test-time optimization.</div>
+</div></td>
+</tr>
+<tr>
+<td class="fig"><a href="../images/full/growbrep-results.webp"><img src="../images/growbrep.jpg" width="300" height="130" alt="GrowBrep framework"><img class="flip" src="../images/growbrep-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:130px">
+<div><b>GrowBrep: Growing Closed B-Rep Shells One Face at a Time under Grammar Constraints</b></div>
+<div><b>Zidian&nbsp;Qiu</b>, Rendong&nbsp;Liang, Jiale&nbsp;Xu, Shurui&nbsp;Liu, Ancong&nbsp;Wu, Yuanming&nbsp;Hu</div>
+<div><i>ICLR 2027</i>, under review</div>
+<div>A grammar guarantees closed B-Rep shells: 81.7% of samples on ABC are valid solids, against 49.0% for the strongest baseline.</div>
+</div></td>
+</tr>
+<tr>
+<td class="fig"><a href="../images/full/pano3dcomposer-results.webp"><img src="../images/pano3dcomposer.jpg" width="300" height="148" alt="Pano3DComposer framework"><img class="flip" src="../images/pano3dcomposer-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:148px">
+<div><a href="https://qiuzidian.github.io/pano3dcomposer-page/"><b>Pano3DComposer: Feed-Forward Compositional 3D Scene Generation from Single Panoramic Image</b></a></div>
+<div><b>Zidian&nbsp;Qiu</b>, Ancong&nbsp;Wu</div>
+<div><i>CVPR</i>, 2026 &nbsp;[ <a href="https://qiuzidian.github.io/pano3dcomposer-page/">Project page</a> | <a href="https://arxiv.org/abs/2603.05908">arXiv</a> | <a href="https://github.com/qiuzidian/Pano3DComposer">Code</a> ]</div>
+<div>Generates a compositional 3D scene from a single 360&deg; panorama in about 20 seconds, feed-forward. Any off-the-shelf 3D generator can be plugged in for the objects without retraining.</div>
+</div></td>
+</tr>
+<tr>
+<td class="fig"><a href="../images/full/lrvc-results.webp"><img src="../images/lrvc.jpg" width="300" height="130" alt="Framework of the video compression paper"><img class="flip" src="../images/lrvc-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:130px">
+<div><a href="https://doi.org/10.1007/978-981-95-3398-5_36"><b>Accelerating Learned Video Compression via Low-Resolution Representation Learning</b></a></div>
+<div><b>Zidian&nbsp;Qiu</b>, Zongyao&nbsp;He, Zhi&nbsp;Jin</div>
+<div><i>ICIG</i>, 2025 &nbsp;[ <a href="https://doi.org/10.1007/978-981-95-3398-5_36">Paper</a> | <a href="https://arxiv.org/abs/2407.16418">arXiv</a> ]</div>
+<div>Moves most of the computation of a learned video codec to low-resolution features, keeping the compression ratio of <span class="nw">DCVC-HEM</span> with 3&times; faster encoding and 7&times; faster decoding.</div>
+</div></td>
+</tr>
+<tr>
+<td class="fig"><a href="../images/full/sc-nafssr-results.webp"><img src="../images/sc-nafssr.jpg" width="300" height="150" alt="SC-NAFSSR framework"><img class="flip" src="../images/sc-nafssr-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:150px">
+<div><a href="https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/html/Qiu_SC-NAFSSR_Perceptual-Oriented_Stereo_Image_Super-Resolution_Using_Stereo_Consistency_Guided_NAFSSR_CVPRW_2023_paper.html"><b>SC-NAFSSR: Perceptual-Oriented Stereo Image Super-Resolution Using Stereo Consistency Guided NAFSSR</b></a></div>
+<div><b>Zidian&nbsp;Qiu</b>, Zongyao&nbsp;He, Zhihao&nbsp;Zhan, Zilin&nbsp;Pan, Xingyuan&nbsp;Xian, Zhi&nbsp;Jin</div>
+<div><i>CVPR Workshops (NTIRE)</i>, 2023 &nbsp;[ <a href="https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/html/Qiu_SC-NAFSSR_Perceptual-Oriented_Stereo_Image_Super-Resolution_Using_Stereo_Consistency_Guided_NAFSSR_CVPRW_2023_paper.html">Paper</a> | <a href="https://github.com/FVL2020/SC-NAFSSR">Code</a> ]</div>
+<div>Perceptual-oriented stereo super-resolution with stereo-consistency supervision on every cross-attention module. 2nd place in NTIRE 2023 Stereo SR, Track 2.</div>
+</div></td>
+</tr>
+</table>
+
+<hr>
+
+<h2>最新动态</h2>
+<ul class="news">
+<li><b>2026.11</b>：X-3DComposer 已发布在 arXiv，代码和模型权重同步开源。</li>
+<li><b>2026.05</b>：加入 Meshy 实习。</li>
+<li><b>2026.02</b>：Pano3DComposer 被 CVPR 2026 接收。</li>
+<li><b>2024.09</b>：进入中山大学计算机学院攻读硕士学位。</li>
+<li><b>2023.03</b>：在 NTIRE 2023 双目图像超分辨率挑战赛 Track 2 中获得第二名。</li>
+</ul>
+
+<hr>
+
+<h2>经历</h2>
+<ul class="news">
+<li><b>2026.05 至今</b>：Meshy，算法实习生，CAD 生成</li>
+<li><b>2024.09 至今</b>：中山大学计算机学院，计算机科学与技术硕士，导师吴岸聪副教授</li>
+<li><b>2023.07–2023.09</b>：北京留形科技有限公司，算法实习生，双目鱼眼视频超分辨率</li>
+<li><b>2020.09–2024.06</b>：中山大学智能工程学院，智能科学与技术本科，导师金枝教授</li>
+</ul>
+
+<hr>
+
+<p class="foot"><a href="https://autumnsonsweet.github.io/"><img class="button" src="../images/projects-games.png" width="88" height="31" alt="我的项目和游戏" title="我的项目和游戏"></a></p>
+
+</div>
+</body>
+</html>

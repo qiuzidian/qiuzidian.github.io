@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zidian Qiu's Home Page</title>
+<meta name="description" content="Zidian Qiu, master's student at Sun Yat-sen University, working on 3D content generation.">
+<link rel="alternate" hreflang="zh-CN" href="zh/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+<h1>Zidian Qiu's Home Page</h1>
+
+<div class="sign" role="img" aria-label="Under construction"><p>UNDER CONSTRUCTION</p></div>
+
+<hr>
+
+<table class="box" role="presentation">
+<tr>
+<td class="portrait"><img src="images/photo.jpg" width="140" height="196" alt="Zidian Qiu"></td>
+<td class="about">
+<p>I'm a master's student in the School of Computer Science and Engineering at <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>, advised by Prof. <a href="https://isee-ai.cn/~wuancong">Ancong Wu</a>. I received my bachelor's degree in Intelligence Science and Technology from SYSU, where I worked with Prof. <a href="https://ise.sysu.edu.cn/teacher/JinZhi">Zhi Jin</a>.</p>
+<p>My research is on 3D content generation, mainly compositional 3D scene generation and CAD generation. Earlier I worked on stereo image super-resolution and video compression. I'm currently a research intern at <a href="https://www.meshy.ai/">Meshy</a>, working on CAD generation.</p>
+<p>Email: <a href="mailto:qiuzd@mail2.sysu.edu.cn">qiuzd@mail2.sysu.edu.cn</a></p>
+<p>[ <a href="https://github.com/qiuzidian">GitHub</a> | <a href="zh/" lang="zh-CN" hreflang="zh-CN">中文版</a> ]</p>
+</td>
+</tr>
+</table>
+
+<hr>
+
+<h2>Research</h2>
+
+<!--
+  一篇论文一行，新的放上面；最新一篇在标题后加 <span class="new">NEW!</span>
+  images/名字.jpg 平时显示，images/名字-results.jpg 鼠标移上去显示（尺寸相同），images/full/ 下放点开看的原图。
+  图统一宽 300 px，高度按图片宽高比（2.0 到 2.3）算，和右边的文字差不多高；文字比图矮时铺满图的高度（.lines 的 min-height），图比文字矮时，白底的图框和图连成一片。
+-->
+
+<table class="box papers" role="presentation">
+<tr>
+<td class="fig"><a href="images/full/x-3dcomposer-results.webp"><img src="images/x-3dcomposer.jpg" width="300" height="140" alt="X-3DComposer framework"><img class="flip" src="images/x-3dcomposer-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:140px">
+<div><a href="https://arxiv.org/abs/2611.32491"><b>X-3DComposer: Feed-Forward 3D Scene Composition with Any Assets from Any Views</b></a> <span class="new">NEW!</span></div>
+<div><b>Zidian&nbsp;Qiu</b>, Ancong&nbsp;Wu</div>
+<div><i>CVPR 2027</i>, under review &nbsp;[ <a href="https://arxiv.org/abs/2611.32491">arXiv</a> | <a href="https://github.com/qiuzidian/X-3DComposer">Code</a> ]</div>
+<div>Given scene images from any views and a 3D asset for each object, predicts the rotation, translation and scale of every object in a single forward pass, without test-time optimization.</div>
+</div></td>
+</tr>
+<tr>
+<td class="fig"><a href="images/full/growbrep-results.webp"><img src="images/growbrep.jpg" width="300" height="130" alt="GrowBrep framework"><img class="flip" src="images/growbrep-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:130px">
+<div><b>GrowBrep: Growing Closed B-Rep Shells One Face at a Time under Grammar Constraints</b></div>
+<div><b>Zidian&nbsp;Qiu</b>, Rendong&nbsp;Liang, Jiale&nbsp;Xu, Shurui&nbsp;Liu, Ancong&nbsp;Wu, Yuanming&nbsp;Hu</div>
+<div><i>ICLR 2027</i>, under review</div>
+<div>A grammar guarantees closed B-Rep shells: 81.7% of samples on ABC are valid solids, against 49.0% for the strongest baseline.</div>
+</div></td>
+</tr>
+<tr>
+<td class="fig"><a href="images/full/pano3dcomposer-results.webp"><img src="images/pano3dcomposer.jpg" width="300" height="148" alt="Pano3DComposer framework"><img class="flip" src="images/pano3dcomposer-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:148px">
+<div><a href="https://qiuzidian.github.io/pano3dcomposer-page/"><b>Pano3DComposer: Feed-Forward Compositional 3D Scene Generation from Single Panoramic Image</b></a></div>
+<div><b>Zidian&nbsp;Qiu</b>, Ancong&nbsp;Wu</div>
+<div><i>CVPR</i>, 2026 &nbsp;[ <a href="https://qiuzidian.github.io/pano3dcomposer-page/">Project page</a> | <a href="https://arxiv.org/abs/2603.05908">arXiv</a> | <a href="https://github.com/qiuzidian/Pano3DComposer">Code</a> ]</div>
+<div>Generates a compositional 3D scene from a single 360&deg; panorama in about 20 seconds, feed-forward. Any off-the-shelf 3D generator can be plugged in for the objects without retraining.</div>
+</div></td>
+</tr>
+<tr>
+<td class="fig"><a href="images/full/lrvc-results.webp"><img src="images/lrvc.jpg" width="300" height="130" alt="Framework of the video compression paper"><img class="flip" src="images/lrvc-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:130px">
+<div><a href="https://doi.org/10.1007/978-981-95-3398-5_36"><b>Accelerating Learned Video Compression via Low-Resolution Representation Learning</b></a></div>
+<div><b>Zidian&nbsp;Qiu</b>, Zongyao&nbsp;He, Zhi&nbsp;Jin</div>
+<div><i>ICIG</i>, 2025 &nbsp;[ <a href="https://doi.org/10.1007/978-981-95-3398-5_36">Paper</a> | <a href="https://arxiv.org/abs/2407.16418">arXiv</a> ]</div>
+<div>Moves most of the computation of a learned video codec to low-resolution features, keeping the compression ratio of <span class="nw">DCVC-HEM</span> with 3&times; faster encoding and 7&times; faster decoding.</div>
+</div></td>
+</tr>
+<tr>
+<td class="fig"><a href="images/full/sc-nafssr-results.webp"><img src="images/sc-nafssr.jpg" width="300" height="150" alt="SC-NAFSSR framework"><img class="flip" src="images/sc-nafssr-results.jpg" alt="" aria-hidden="true"></a></td>
+<td class="paper"><div class="lines" style="min-height:150px">
+<div><a href="https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/html/Qiu_SC-NAFSSR_Perceptual-Oriented_Stereo_Image_Super-Resolution_Using_Stereo_Consistency_Guided_NAFSSR_CVPRW_2023_paper.html"><b>SC-NAFSSR: Perceptual-Oriented Stereo Image Super-Resolution Using Stereo Consistency Guided NAFSSR</b></a></div>
+<div><b>Zidian&nbsp;Qiu</b>, Zongyao&nbsp;He, Zhihao&nbsp;Zhan, Zilin&nbsp;Pan, Xingyuan&nbsp;Xian, Zhi&nbsp;Jin</div>
+<div><i>CVPR Workshops (NTIRE)</i>, 2023 &nbsp;[ <a href="https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/html/Qiu_SC-NAFSSR_Perceptual-Oriented_Stereo_Image_Super-Resolution_Using_Stereo_Consistency_Guided_NAFSSR_CVPRW_2023_paper.html">Paper</a> | <a href="https://github.com/FVL2020/SC-NAFSSR">Code</a> ]</div>
+<div>Perceptual-oriented stereo super-resolution with stereo-consistency supervision on every cross-attention module. 2nd place in NTIRE 2023 Stereo SR, Track 2.</div>
+</div></td>
+</tr>
+</table>
+
+<hr>
+
+<h2>What's New</h2>
+<ul class="news">
+<li><b>Nov 2026</b>: X-3DComposer is on arXiv, with code and weights.</li>
+<li><b>May 2026</b>: Started a research internship at Meshy.</li>
+<li><b>Feb 2026</b>: Pano3DComposer was accepted to CVPR 2026.</li>
+<li><b>Sep 2024</b>: Started my master's at Sun Yat-sen University.</li>
+<li><b>Mar 2023</b>: 2nd place in Track 2 of the NTIRE 2023 Stereo Image Super-Resolution Challenge.</li>
+</ul>
+
+<hr>
+
+<h2>Education and Experience</h2>
+<ul class="news">
+<li><b>May 2026 &ndash; now</b>: Research intern, <a href="https://www.meshy.ai/">Meshy</a>. CAD generation.</li>
+<li><b>Sep 2024 &ndash; now</b>: M.S. student, School of Computer Science and Engineering, Sun Yat-sen University. Advisor: Prof. Ancong Wu.</li>
+<li><b>Jul &ndash; Sep 2023</b>: Algorithm intern, Manifold Tech, Beijing. Stereo fisheye video super-resolution.</li>
+<li><b>2020 &ndash; 2024</b>: B.E. in Intelligence Science and Technology, School of Intelligent Systems Engineering, Sun Yat-sen University. Advisor: Prof. Zhi Jin.</li>
+</ul>
+
+<hr>
+
+<p class="foot"><a href="https://autumnsonsweet.github.io/"><img class="button" src="images/projects-games.png" width="88" height="31" alt="My projects and games" title="My projects and games"></a></p>
+
+</div>
+</body>
+</html>
