@@ -90,10 +90,47 @@ hr {
   vertical-align: top;
 }
 
+/* The photo fills its cell, which is as tall as the text beside it: the photo is trimmed to
+   the cell (object-fit) instead of leaving grey above and below it. At the full page width
+   the cell is close to the photo's shape, so at most a few pixels go; the bottom, with the
+   date stamp, is kept. Narrower, the text gets much taller, so the photo goes above it. */
 .box .portrait {
-  width: 1%;
+  position: relative;
+  width: 160px;
   padding: 8px;
-  vertical-align: middle;
+}
+
+.portrait img {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  box-sizing: border-box;
+  width: calc(100% - 16px);
+  height: calc(100% - 16px);
+  object-fit: cover;
+  object-position: 50% 100%;
+}
+
+@media (max-width: 839px) {
+  .intro,
+  .intro tbody,
+  .intro tr,
+  .intro td {
+    display: block;
+  }
+
+  .intro { padding: 1px; }
+
+  .intro td + td { margin-top: 2px; }
+
+  .box .portrait { width: auto; }
+
+  .portrait img {
+    position: static;
+    width: 142px;
+    height: auto;
+    margin: 0 auto;
+  }
 }
 
 .box .fig {
@@ -234,8 +271,4 @@ hr {
   .box td + td {
     margin-top: 2px;
   }
-
-  .box .portrait { width: auto; }
-
-  .portrait img { margin: 0 auto; }
 }
